@@ -22,7 +22,7 @@ function App() {
   return (
     <div className="container">
       <h1>10 Things that Require Zero Talent</h1>
-      <h3>by Nash T. Gutierrez</h3>
+      <h3>by John M. Lustre</h3>
 
       <img src={skill.url} alt={skill.alt} />
 
